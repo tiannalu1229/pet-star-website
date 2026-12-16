@@ -1,0 +1,27 @@
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+
+# Credentials, private certificates and local artifacts
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+id_rsa*
+id_ed25519*
+certs/
+secrets/
+backups/
+outputs/
+*.dump
+*.sql.gz
+*.sqlite
+*.sqlite3
+*.db
+coverage/
+playwright-report/
+test-results/
+!.env.*.example
